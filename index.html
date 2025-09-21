@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do you want me?</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Você me quer?</h1>
+        <br>
+        <button class="btn-no">Não</button>
+        <button class="btn-yes">Sim</button>
+
+        <form id="form" action="" method="post">
+            <label for="name">
+                <span>Nome <code class="required">*</code></span>
+                <input type="text" id="name" name="name" placeholder="Digite seu nome">
+            </label>
+
+            <label for="justify">
+                <span>Justificativa <code class="required">*</code> (min. 50 caracteres)</span>
+                <textarea class="justify" id="justify" name="justify" placeholder="Digite sua justificativa"></textarea>
+            </label>
+
+            <button class="btn-yes" type="submit">Enviar</button>
+        </form>
+
+        <div id="no-success" class="result">
+            <h2>Justo! Muito obrigado por responder!</h2>
+        </div>
+
+        <div id="yes-success" class="result">
+            <h2>Justificativa enviada! Muito obrigado por responder, aguarde a análise.</h2>
+        </div>
+    </div>
+</body>
+</html>
